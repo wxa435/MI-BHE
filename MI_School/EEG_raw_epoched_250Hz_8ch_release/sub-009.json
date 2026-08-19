@@ -1,0 +1,106 @@
+{
+  "participant_id": "sub-009",
+  "file": "sub-009.npz",
+  "data_key": "signals_uv",
+  "data_shape": [
+    600,
+    2312,
+    8
+  ],
+  "data_dtype": "float32",
+  "units": "microvolts",
+  "source_sampling_rate_hz": 500.0,
+  "sampling_rate_hz": 250.0,
+  "nominal_trial_duration_sec": 9.25,
+  "epoch_samples": 2312,
+  "epoch_sample_count_rule": "int(round(9.25 * 250)); Python ties-to-even rounding",
+  "last_sample_time_sec": 9.244000434875488,
+  "channels": [
+    "F3",
+    "F4",
+    "Fz",
+    "C3",
+    "C4",
+    "Cz",
+    "P3",
+    "P4"
+  ],
+  "channel_types": [
+    "EEG",
+    "EEG",
+    "EEG",
+    "EEG",
+    "EEG",
+    "EEG",
+    "EEG",
+    "EEG"
+  ],
+  "n_sessions": 3,
+  "n_trials": 600,
+  "label_mapping": {
+    "left": 0,
+    "right": 1,
+    "tongue": 2,
+    "feet": 3
+  },
+  "label_counts": {
+    "left": 150,
+    "right": 150,
+    "tongue": 150,
+    "feet": 150
+  },
+  "session_summaries": [
+    {
+      "session": 1,
+      "session_name": "T1",
+      "recording_offset_sec": 60.0,
+      "event_rows_considered": 200,
+      "epochs_written": 200
+    },
+    {
+      "session": 2,
+      "session_name": "T2",
+      "recording_offset_sec": 60.0,
+      "event_rows_considered": 200,
+      "epochs_written": 200
+    },
+    {
+      "session": 3,
+      "session_name": "T3",
+      "recording_offset_sec": 60.0,
+      "event_rows_considered": 200,
+      "epochs_written": 200
+    }
+  ],
+  "n_skipped_trials": 0,
+  "skipped_trials": [],
+  "trial_definition_sec": {
+    "fixation": [
+      0.0,
+      2.0
+    ],
+    "cue": [
+      2.0,
+      3.25
+    ],
+    "imagery": [
+      3.25,
+      7.25
+    ],
+    "rest": [
+      7.25,
+      9.25
+    ]
+  },
+  "processing": [
+    "BrainVision digital values calibrated by MNE and converted from volts to microvolts",
+    "continuous data resampled from 500 Hz to 250 Hz with MNE anti-alias processing",
+    "selected channels: F3, F4, Fz, C3, C4, Cz, P3, P4",
+    "fixed 9.25-second trial epoching",
+    "no digital filtering",
+    "no rereferencing",
+    "no baseline correction",
+    "no normalization",
+    "no artifact rejection"
+  ]
+}

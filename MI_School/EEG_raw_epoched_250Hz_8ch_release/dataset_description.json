@@ -1,0 +1,23 @@
+{
+  "Name": "Four-class motor imagery EEG: minimally processed 8-channel full-trial epochs",
+  "DatasetType": "minimally_processed_epoched_eeg",
+  "Format": "one NPZ file per participant",
+  "NumberOfParticipants": 9,
+  "SourceSamplingFrequencyHz": 500.0,
+  "SamplingFrequencyHz": 250.0,
+  "TrialDurationSec": 9.25,
+  "EpochSamples": 2312,
+  "EpochSampleCountRule": "int(round(9.25 * 250)); Python ties-to-even rounding",
+  "SignalUnits": "microvolts",
+  "SelectedChannels": [
+    "F3",
+    "F4",
+    "Fz",
+    "C3",
+    "C4",
+    "Cz",
+    "P3",
+    "P4"
+  ],
+  "License": "TO_BE_CONFIRMED_BEFORE_PUBLIC_RELEASE"
+}
